@@ -1,11 +1,11 @@
 // server.js
+require('dotenv').config(); // or dotenv.config()
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
-const dotenv = require('dotenv');
 const connectDB = require('./config/db');
 
-dotenv.config();
+
 const app = express();
 
 // Connect Database
